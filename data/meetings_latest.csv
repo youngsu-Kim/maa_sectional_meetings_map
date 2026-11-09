@@ -19,6 +19,7 @@ row-7,0,fall,current,IOWA,"November 13-14, 2026","Creighton University, Omaha, N
 row-8,0,spring,past,KANSAS,"March 27-28, 2026",Fort Hays State University,"Opel Jones, Hortensia Soto",https://www.kansas.maa.org/,38.8706832,-99.3442115,ok,
 row-9,0,spring,past,KENTUCKY,"April 10-11, 2026",Thomas More University,"Ranthony Clark, Dhanuja Kasturiratna",https://www.kentucky.maa.org/,39.0209185,-84.5676956,ok,
 row-10,0,spring,past,LOUISIANA-MISSISSIPPI,"February 26-28, 2026",University of Lafayette,"Richard Cleary, Lauren Keough, Doug Ensley",https://www.la-ms.maa.org/2026-meeting,40.724044,-73.9961681,ok,
+row-10,1,spring,upcoming,LOUISIANA-MISSISSIPPI,"February 25-27, 2027",Mississippi State University,"Camille McKayle, Shanise Walker, April Strom",https://www.la-ms.maa.org/2026-meeting,33.4386876,-88.7943232,ok,
 row-11,0,spring,past,MD-DC-VA,"Apr. 24–25, 2026",Frederick County Community College,"Opel Jones, Alexander Diaz-Lopez",http://sections.maa.org/mddcva/,39.451578,-77.4181668,ok,
 row-11,1,fall,past,MD-DC-VA,"Oct. 30–31, 2026",Randolph Macon College,,http://sections.maa.org/mddcva/,37.7625105,-77.4795421,ok,
 row-12,0,spring,past,METROPOLITAN NEW YORK,"May 2, 2026",Saint Thomas Aquinas College,"Tamara Lakins, Po-Shen Loh",http://sections.maa.org/metrony/,41.0412949,-73.9371582,ok,"corrected from 'St. Thomas Aquinas College' (OSM records the Sparkill NY campus as ""Saint Thomas Aquinas College""; the ""St."" spelling only matches a college in California)"
@@ -41,6 +42,7 @@ row-23,1,fall,past,SEAWAY,"Oct 23 - 24, 2026",Utica University,"David Clark, Ama
 row-24,0,spring,past,SOUTHEASTERN,"March 26-28, 2026",University of North Alabama,Hortensia Soto,https://southeastern.maa.org/,34.8076805,-87.6817474,ok,
 row-24,1,spring,upcoming,SOUTHEASTERN,"March 18-20, 2027",Georgia Southern University,,https://southeastern.maa.org/,32.4214381,-81.7845053,ok,
 row-25,0,spring,past,SOUTHERN CALIFORNIA - NEVADA,"March 28, 2026",University of Southern California,Thomas Murphy,http://sections.maa.org/socalnv/,34.021869,-118.2858579,ok,
+row-25,1,fall,past,SOUTHERN CALIFORNIA - NEVADA,"October 24, 2026","California State University, Los Angeles","Dr. Anne Cawley, Dr. Pamela Harris, Dr. Evan Rosenman",http://sections.maa.org/socalnv/,33.7817709,-118.1152001,ok,
 row-26,0,spring,past,SOUTHWESTERN,"March 27-28, 2026",Paradise Valley Community College,"Tab Hashim, Liz Arnold",https://www.southwestern.maa.org/,33.6514888,-112.0106503,ok,
 row-27,0,spring,past,TEXAS,"March 27-28, 2026","Baylor University, TX","Pamela Harris (Polya), Priya Prisad, Noelle Sawyer (AWM)",http://sections.maa.org/texas/,31.5504341,-97.1102906,ok,
 row-28,0,spring,past,WISCONSIN,"April 10-11, 2026",University of Wisconsin—River Falls,"Lauren Keough, Erick Hofacker, Victor Piercey",https://www.wisconsin.maa.org/,44.8481427,-92.6193599,ok,

@@ -15,7 +15,8 @@ row-4,1,spring,upcoming,ILLINOIS,"March 27-28, 2027",University of Illinois-Spri
 row-5,0,spring,past,INDIANA,"April 10-11, 2026",Purdue University-Fort Wayne,"Noelle Sawyer (AWM), Mark Daniel Ward, John Rickert",https://www.indiana.maa.org/,41.1195851,-85.1057072,ok,
 row-5,1,fall,past,INDIANA,"October 3, 2026","Hanover College, Hanover, IN",Dr. Megan Heyman,https://www.indiana.maa.org/,38.7165177,-85.4616428,ok,
 row-6,0,spring,past,INTERMOUNTAIN,"March 27-28, 2026",Brigham Young University,"Ben Woodruff, Lauralea Otis, Robert Lang",https://www.intermountain.maa.org/,40.2498073,-111.6499458,ok,
-row-7,0,fall,current,IOWA,"November 13-14, 2026","Creighton University, Omaha, NE",,https://www.iowa.maa.org/,41.2658565,-95.9450555,ok,"corrected from 'Creighton University, Omaha, NB' (MAA page typo: NB is New Brunswick; Nebraska is NE)"
+row-6,1,spring,upcoming,INTERMOUNTAIN,"April 9-10, 2027",Weber State University,"Pamela Harris (Polya), Judith Covington (MAA Section)",https://www.intermountain.maa.org/,41.1920906,-111.9391269,ok,
+row-7,0,fall,current,IOWA,"November 13-14, 2026","Creighton University, Omaha, NE","Tim Chartier, Judith Covington, Susan Crook",https://www.iowa.maa.org/,41.2658565,-95.9450555,ok,"corrected from 'Creighton University, Omaha, NB' (MAA page typo: NB is New Brunswick; Nebraska is NE)"
 row-8,0,spring,past,KANSAS,"March 27-28, 2026",Fort Hays State University,"Opel Jones, Hortensia Soto",https://www.kansas.maa.org/,38.8706832,-99.3442115,ok,
 row-9,0,spring,past,KENTUCKY,"April 10-11, 2026",Thomas More University,"Ranthony Clark, Dhanuja Kasturiratna",https://www.kentucky.maa.org/,39.0209185,-84.5676956,ok,
 row-10,0,spring,past,LOUISIANA-MISSISSIPPI,"February 26-28, 2026",University of Lafayette,"Richard Cleary, Lauren Keough, Doug Ensley",https://www.la-ms.maa.org/2026-meeting,40.724044,-73.9961681,ok,

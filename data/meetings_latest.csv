@@ -10,8 +10,8 @@ row-2,0,spring,past,FLORIDA,"Feb. 20-21, 2026",Florida State College,"Richard Cl
 row-2,1,fall,current,FLORIDA,"Dec. 4, 2026",University of South Florida St. Petersburg,,http://sections.maa.org/florida/,27.7627389,-82.6361822,ok,corrected from 'University of South Florida St. Petersberg' (MAA page typo: Petersberg -> St. Petersburg)
 row-3,0,spring,past,GOLDEN,"March 7, 2026",Santa Clara University,"Bill Dunham, Frank Farris, Hannah Larson, Cindy Wyels",http://sections.maa.org/golden/,37.3486243,-121.936544,ok,
 row-3,1,spring,upcoming,GOLDEN,"Feb 27, 2027",California State University Monterey Bay,,http://sections.maa.org/golden/,36.6537668,-121.7973446,ok,"corrected from 'California State University, Seaside, CA' (campus is CSU Monterey Bay; Nominatim knows it under this name)"
-row-4,0,spring,past,ILLINOIS,"March 27-28, 2026",University of Illinois-Springfield,"Lauren Keough (AWM), Paul Blanchard (Visitor), Hei-Chi Chan, Paul Sirvatka",http://sections.maa.org/illinois/,39.7288145,-89.6172915,ok,
-row-4,1,spring,upcoming,ILLINOIS,"March 27-28, 2027",University of Illinois-Springfield,"Lauren Keough (AWM), Paul Blanchard (Visitor), Hei-Chi Chan, Paul Sirvatka",http://sections.maa.org/illinois/,39.7288145,-89.6172915,ok,
+row-4,0,spring,past,ILLINOIS,"March 27-28, 2026",University of Illinois-Springfield,"Lauren Keough, Paul Blanchard, Hei-Chi Chan, Paul Sirvatka",http://sections.maa.org/illinois/,39.7288145,-89.6172915,ok,
+row-4,1,spring,upcoming,ILLINOIS,"March 27-28, 2027",University of Illinois-Springfield,"Lauren Keough, Paul Blanchard, Hei-Chi Chan, Paul Sirvatka",http://sections.maa.org/illinois/,39.7288145,-89.6172915,ok,
 row-5,0,spring,past,INDIANA,"April 10-11, 2026",Purdue University-Fort Wayne,"Noelle Sawyer (AWM), Mark Daniel Ward, John Rickert",https://www.indiana.maa.org/,41.1195851,-85.1057072,ok,
 row-5,1,fall,past,INDIANA,"October 3, 2026","Hanover College, Hanover, IN",Dr. Megan Heyman,https://www.indiana.maa.org/,38.7165177,-85.4616428,ok,
 row-6,0,spring,past,INTERMOUNTAIN,"March 27-28, 2026",Brigham Young University,"Ben Woodruff, Lauralea Otis, Robert Lang",https://www.intermountain.maa.org/,40.2498073,-111.6499458,ok,
